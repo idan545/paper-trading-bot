@@ -1,6 +1,6 @@
 {
   "base_currency": "USD",
-  "cash": 336.3970832919651,
+  "cash": 465.38732969352304,
   "commission_rate": 0.0,
   "min_commission": 0.0,
   "positions": {
@@ -11,14 +11,6 @@
       "currency": "USD",
       "stop": 399.28691413930136,
       "target": 468.5394227132184
-    },
-    "WMT": {
-      "symbol": "WMT",
-      "quantity": 0.9925,
-      "avg_price": 125.72283366394042,
-      "currency": "USD",
-      "stop": 118.11758593785008,
-      "target": 140.93332911612112
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -803,6 +795,24 @@
       "target": 399.86390845517934,
       "avg_cost": 0.0,
       "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-01T10:05:39.547966+00:00",
+      "symbol": "WMT",
+      "side": "SELL",
+      "quantity": 0.9925,
+      "price": 129.96498377990724,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 465.38732969352304,
+      "cash_before": 336.3970832919651,
+      "total": 128.99024640155795,
+      "usd_ils": 3.2567200660705566,
+      "reason": "signal",
+      "stop": 0.0,
+      "target": 0.0,
+      "avg_cost": 125.72283366394042,
+      "realized_pnl": 4.210333990097071
     }
   ],
   "meta": {
