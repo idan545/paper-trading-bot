@@ -1,6 +1,6 @@
 {
   "base_currency": "USD",
-  "cash": 465.38732969352304,
+  "cash": 192.11285342785536,
   "commission_rate": 0.0,
   "min_commission": 0.0,
   "positions": {
@@ -19,6 +19,38 @@
       "currency": "USD",
       "stop": 338.1469635962018,
       "target": 399.86390845517934
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "quantity": 0.2907,
+      "avg_price": 263.1815127868652,
+      "currency": "USD",
+      "stop": 238.1624425908831,
+      "target": 313.2196531788294
+    },
+    "AVGO": {
+      "symbol": "AVGO",
+      "quantity": 0.1567,
+      "avg_price": 338.99662307739254,
+      "currency": "USD",
+      "stop": 292.59137541922917,
+      "target": 431.80711839371935
+    },
+    "ESLT": {
+      "symbol": "ESLT",
+      "quantity": 0.121,
+      "avg_price": 714.3670147705078,
+      "currency": "USD",
+      "stop": 654.0296568752757,
+      "target": 835.041730560972
+    },
+    "PLTR": {
+      "symbol": "PLTR",
+      "quantity": 0.3128,
+      "avg_price": 182.89140305328368,
+      "currency": "USD",
+      "stop": 159.53884836289677,
+      "target": 229.59651243405747
     }
   },
   "trades": [
@@ -813,6 +845,78 @@
       "target": 0.0,
       "avg_cost": 125.72283366394042,
       "realized_pnl": 4.210333990097071
+    },
+    {
+      "timestamp": "2026-12-02T16:57:46.287754+00:00",
+      "symbol": "AMZN",
+      "side": "BUY",
+      "quantity": 0.2907,
+      "price": 263.1815127868652,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 388.8804639263813,
+      "cash_before": 465.38732969352304,
+      "total": 76.50686576714172,
+      "usd_ils": 3.2599000930786133,
+      "reason": "signal",
+      "stop": 238.1624425908831,
+      "target": 313.2196531788294,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-02T16:57:46.296245+00:00",
+      "symbol": "AVGO",
+      "side": "BUY",
+      "quantity": 0.1567,
+      "price": 338.99662307739254,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 335.7596930901539,
+      "cash_before": 388.8804639263813,
+      "total": 53.120770836227415,
+      "usd_ils": 3.2599000930786133,
+      "reason": "signal",
+      "stop": 292.59137541922917,
+      "target": 431.80711839371935,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-02T16:57:46.317590+00:00",
+      "symbol": "ESLT",
+      "side": "BUY",
+      "quantity": 0.121,
+      "price": 714.3670147705078,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 249.3212843029225,
+      "cash_before": 335.7596930901539,
+      "total": 86.43840878723144,
+      "usd_ils": 3.2599000930786133,
+      "reason": "signal",
+      "stop": 654.0296568752757,
+      "target": 835.041730560972,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-02T16:57:46.328470+00:00",
+      "symbol": "PLTR",
+      "side": "BUY",
+      "quantity": 0.3128,
+      "price": 182.89140305328368,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 192.11285342785536,
+      "cash_before": 249.3212843029225,
+      "total": 57.20843087506714,
+      "usd_ils": 3.2599000930786133,
+      "reason": "signal",
+      "stop": 159.53884836289677,
+      "target": 229.59651243405747,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
     }
   ],
   "meta": {
