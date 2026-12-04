@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-03T21:06:44+00:00",
+  "as_of": "2026-12-04T10:45:19+00:00",
   "base_currency": "USD",
-  "usd_ils": 3.2547,
-  "total_value": 730.02,
+  "usd_ils": 3.2848,
+  "total_value": 730.08,
   "cash": 192.11,
-  "invested": 537.9,
-  "day_change": -0.46,
-  "day_change_pct": -0.0006,
+  "invested": 537.97,
+  "day_change": 0.06,
+  "day_change_pct": 0.0001,
   "total_change_pct": -0.0266,
   "num_positions": 6,
   "num_trades": 48,
@@ -17,10 +17,10 @@
       "is_tase": false,
       "quantity": 0.327,
       "avg_price": 422.37,
-      "current_price": 430.14,
-      "unrealized_pnl": 2.54,
-      "unrealized_pnl_pct": 0.0184,
-      "value_base": 140.66,
+      "current_price": 430.33,
+      "unrealized_pnl": 2.6,
+      "unrealized_pnl_pct": 0.0188,
+      "value_base": 140.72,
       "cost_base": 138.12,
       "stop": 399.29,
       "target": 468.54
@@ -422,12 +422,18 @@
       "value": 730.02,
       "contributed": 750.0,
       "bench": 724.5
+    },
+    {
+      "date": "2026-12-04",
+      "value": 730.08,
+      "contributed": 750.0,
+      "bench": 724.41
     }
   ],
   "starting_cash": 150.0,
   "deposited": 600.0,
   "contributed": 750.0,
-  "profit": -19.98,
+  "profit": -19.92,
   "num_deposits": 2,
   "next_deposit": {
     "date": "2026-12-10",
@@ -1325,9 +1331,9 @@
   ],
   "benchmark": {
     "symbol": "SPY",
-    "value": 724.5,
+    "value": 724.41,
     "contributed": 750.0,
-    "change_pct": -0.034,
+    "change_pct": -0.0341,
     "start_date": "2026-10-09"
   }
 }
