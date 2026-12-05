@@ -1,6 +1,6 @@
 {
   "base_currency": "USD",
-  "cash": 192.11285342785536,
+  "cash": 266.06482418723874,
   "commission_rate": 0.0,
   "min_commission": 0.0,
   "positions": {
@@ -19,14 +19,6 @@
       "currency": "USD",
       "stop": 338.1469635962018,
       "target": 399.86390845517934
-    },
-    "AMZN": {
-      "symbol": "AMZN",
-      "quantity": 0.2907,
-      "avg_price": 263.1815127868652,
-      "currency": "USD",
-      "stop": 238.1624425908831,
-      "target": 313.2196531788294
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -917,6 +909,24 @@
       "target": 229.59651243405747,
       "avg_cost": 0.0,
       "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-05T02:59:46.769300+00:00",
+      "symbol": "AMZN",
+      "side": "SELL",
+      "quantity": 0.2907,
+      "price": 254.39274427032473,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 266.06482418723874,
+      "cash_before": 192.11285342785536,
+      "total": 73.9519707593834,
+      "usd_ils": 3.2574400901794434,
+      "reason": "signal",
+      "stop": 0.0,
+      "target": 0.0,
+      "avg_cost": 263.1815127868652,
+      "realized_pnl": -2.5548950077583155
     }
   ],
   "meta": {

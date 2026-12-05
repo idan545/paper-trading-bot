@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-04T10:45:19+00:00",
+  "as_of": "2026-12-05T02:59:46+00:00",
   "base_currency": "USD",
-  "usd_ils": 3.2848,
-  "total_value": 730.08,
-  "cash": 192.11,
-  "invested": 537.97,
-  "day_change": 0.06,
-  "day_change_pct": 0.0001,
-  "total_change_pct": -0.0266,
-  "num_positions": 6,
-  "num_trades": 48,
+  "usd_ils": 3.2574,
+  "total_value": 723.16,
+  "cash": 266.06,
+  "invested": 457.09,
+  "day_change": -6.92,
+  "day_change_pct": -0.0095,
+  "total_change_pct": -0.0358,
+  "num_positions": 5,
+  "num_trades": 49,
   "positions": [
     {
       "symbol": "V",
@@ -17,10 +17,10 @@
       "is_tase": false,
       "quantity": 0.327,
       "avg_price": 422.37,
-      "current_price": 430.33,
-      "unrealized_pnl": 2.6,
-      "unrealized_pnl_pct": 0.0188,
-      "value_base": 140.72,
+      "current_price": 430.97,
+      "unrealized_pnl": 2.81,
+      "unrealized_pnl_pct": 0.0204,
+      "value_base": 140.93,
       "cost_base": 138.12,
       "stop": 399.29,
       "target": 468.54
@@ -31,10 +31,10 @@
       "is_tase": false,
       "quantity": 0.3528,
       "avg_price": 358.72,
-      "current_price": 346.85,
-      "unrealized_pnl": -4.19,
-      "unrealized_pnl_pct": -0.0331,
-      "value_base": 122.37,
+      "current_price": 345.87,
+      "unrealized_pnl": -4.53,
+      "unrealized_pnl_pct": -0.0358,
+      "value_base": 122.02,
       "cost_base": 126.56,
       "stop": 338.15,
       "target": 399.86
@@ -45,27 +45,13 @@
       "is_tase": false,
       "quantity": 0.121,
       "avg_price": 714.37,
-      "current_price": 734.52,
-      "unrealized_pnl": 2.44,
-      "unrealized_pnl_pct": 0.0282,
-      "value_base": 88.88,
+      "current_price": 733.77,
+      "unrealized_pnl": 2.35,
+      "unrealized_pnl_pct": 0.0272,
+      "value_base": 88.79,
       "cost_base": 86.44,
       "stop": 654.03,
       "target": 835.04
-    },
-    {
-      "symbol": "AMZN",
-      "currency": "USD",
-      "is_tase": false,
-      "quantity": 0.2907,
-      "avg_price": 263.18,
-      "current_price": 258.78,
-      "unrealized_pnl": -1.28,
-      "unrealized_pnl_pct": -0.0167,
-      "value_base": 75.23,
-      "cost_base": 76.51,
-      "stop": 238.16,
-      "target": 313.22
     },
     {
       "symbol": "PLTR",
@@ -73,10 +59,10 @@
       "is_tase": false,
       "quantity": 0.3128,
       "avg_price": 182.89,
-      "current_price": 181.77,
-      "unrealized_pnl": -0.35,
-      "unrealized_pnl_pct": -0.0061,
-      "value_base": 56.86,
+      "current_price": 177.92,
+      "unrealized_pnl": -1.56,
+      "unrealized_pnl_pct": -0.0272,
+      "value_base": 55.65,
       "cost_base": 57.21,
       "stop": 159.54,
       "target": 229.6
@@ -87,16 +73,24 @@
       "is_tase": false,
       "quantity": 0.1567,
       "avg_price": 339.0,
-      "current_price": 344.08,
-      "unrealized_pnl": 0.8,
-      "unrealized_pnl_pct": 0.015,
-      "value_base": 53.92,
+      "current_price": 317.18,
+      "unrealized_pnl": -3.42,
+      "unrealized_pnl_pct": -0.0644,
+      "value_base": 49.7,
       "cost_base": 53.12,
       "stop": 292.59,
       "target": 431.81
     }
   ],
   "recent_trades": [
+    {
+      "timestamp": "2026-12-05T02:59:46.769300+00:00",
+      "symbol": "AMZN",
+      "side": "SELL",
+      "quantity": 0.2907,
+      "price": 254.39,
+      "currency": "USD"
+    },
     {
       "timestamp": "2026-12-02T16:57:46.328470+00:00",
       "symbol": "PLTR",
@@ -183,14 +177,6 @@
       "side": "BUY",
       "quantity": 0.1332,
       "price": 1094.38,
-      "currency": "USD"
-    },
-    {
-      "timestamp": "2026-11-20T02:30:18.023281+00:00",
-      "symbol": "AAPL",
-      "side": "SELL",
-      "quantity": 0.3672,
-      "price": 349.04,
       "currency": "USD"
     }
   ],
@@ -428,18 +414,42 @@
       "value": 730.08,
       "contributed": 750.0,
       "bench": 724.41
+    },
+    {
+      "date": "2026-12-05",
+      "value": 723.16,
+      "contributed": 750.0,
+      "bench": 713.53
     }
   ],
   "starting_cash": 150.0,
   "deposited": 600.0,
   "contributed": 750.0,
-  "profit": -19.92,
+  "profit": -26.84,
   "num_deposits": 2,
   "next_deposit": {
     "date": "2026-12-10",
     "amount": 300.0
   },
   "activity": [
+    {
+      "type": "SELL",
+      "timestamp": "2026-12-05T02:59:46.769300+00:00",
+      "symbol": "AMZN",
+      "quantity": 0.2907,
+      "price": 254.39,
+      "currency": "USD",
+      "total": 73.95,
+      "commission": 0.0,
+      "cash_before": 192.11,
+      "cash_after": 266.06,
+      "usd_ils": 3.2574,
+      "usd_ils_estimated": false,
+      "reason": "signal",
+      "reason_text": "איתות של האסטרטגיה",
+      "avg_cost": 263.18,
+      "realized_pnl": -2.55
+    },
     {
       "type": "BUY",
       "timestamp": "2026-12-02T16:57:46.328470+00:00",
@@ -1331,9 +1341,9 @@
   ],
   "benchmark": {
     "symbol": "SPY",
-    "value": 724.41,
+    "value": 713.53,
     "contributed": 750.0,
-    "change_pct": -0.0341,
+    "change_pct": -0.0486,
     "start_date": "2026-10-09"
   }
 }
