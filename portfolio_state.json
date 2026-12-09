@@ -1,6 +1,6 @@
 {
   "base_currency": "USD",
-  "cash": 266.06482418723874,
+  "cash": 236.94490918801847,
   "commission_rate": 0.0,
   "min_commission": 0.0,
   "positions": {
@@ -20,14 +20,6 @@
       "stop": 338.1469635962018,
       "target": 399.86390845517934
     },
-    "AVGO": {
-      "symbol": "AVGO",
-      "quantity": 0.1567,
-      "avg_price": 338.99662307739254,
-      "currency": "USD",
-      "stop": 292.59137541922917,
-      "target": 431.80711839371935
-    },
     "ESLT": {
       "symbol": "ESLT",
       "quantity": 0.121,
@@ -43,6 +35,14 @@
       "currency": "USD",
       "stop": 159.53884836289677,
       "target": 229.59651243405747
+    },
+    "META": {
+      "symbol": "META",
+      "quantity": 0.118,
+      "avg_price": 660.950305114746,
+      "currency": "USD",
+      "stop": 599.4450155988418,
+      "target": 783.9608841465545
     }
   },
   "trades": [
@@ -927,6 +927,42 @@
       "target": 0.0,
       "avg_cost": 263.1815127868652,
       "realized_pnl": -2.5548950077583155
+    },
+    {
+      "timestamp": "2026-12-09T06:00:30.532609+00:00",
+      "symbol": "META",
+      "side": "BUY",
+      "quantity": 0.118,
+      "price": 660.950305114746,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 188.07268818369872,
+      "cash_before": 266.06482418723874,
+      "total": 77.99213600354003,
+      "usd_ils": 3.2606000900268555,
+      "reason": "signal",
+      "stop": 599.4450155988418,
+      "target": 783.9608841465545,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T06:00:30.539283+00:00",
+      "symbol": "AVGO",
+      "side": "SELL",
+      "quantity": 0.1567,
+      "price": 311.88398854064945,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 236.94490918801847,
+      "cash_before": 188.07268818369872,
+      "total": 48.87222100431977,
+      "usd_ils": 3.2606000900268555,
+      "reason": "signal",
+      "stop": 0.0,
+      "target": 0.0,
+      "avg_cost": 338.99662307739254,
+      "realized_pnl": -4.248549831907642
     }
   ],
   "meta": {
