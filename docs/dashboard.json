@@ -1,40 +1,26 @@
 {
-  "as_of": "2026-12-11T11:03:35+00:00",
+  "as_of": "2026-12-12T11:22:10+00:00",
   "base_currency": "USD",
-  "usd_ils": 3.3103,
-  "total_value": 1023.6,
-  "cash": 536.94,
-  "invested": 486.66,
-  "day_change": -8.42,
-  "day_change_pct": -0.0082,
-  "total_change_pct": -0.0251,
+  "usd_ils": 3.3043,
+  "total_value": 1029.86,
+  "cash": 603.09,
+  "invested": 426.76,
+  "day_change": 6.26,
+  "day_change_pct": 0.0061,
+  "total_change_pct": -0.0192,
   "num_positions": 5,
-  "num_trades": 51,
+  "num_trades": 53,
   "positions": [
-    {
-      "symbol": "V",
-      "currency": "USD",
-      "is_tase": false,
-      "quantity": 0.327,
-      "avg_price": 422.37,
-      "current_price": 430.51,
-      "unrealized_pnl": 2.66,
-      "unrealized_pnl_pct": 0.0193,
-      "value_base": 140.78,
-      "cost_base": 138.12,
-      "stop": 399.29,
-      "target": 468.54
-    },
     {
       "symbol": "AAPL",
       "currency": "USD",
       "is_tase": false,
       "quantity": 0.3528,
       "avg_price": 358.72,
-      "current_price": 341.43,
-      "unrealized_pnl": -6.1,
-      "unrealized_pnl_pct": -0.0482,
-      "value_base": 120.46,
+      "current_price": 338.65,
+      "unrealized_pnl": -7.08,
+      "unrealized_pnl_pct": -0.0559,
+      "value_base": 119.48,
       "cost_base": 126.56,
       "stop": 338.15,
       "target": 399.86
@@ -45,10 +31,10 @@
       "is_tase": false,
       "quantity": 0.121,
       "avg_price": 714.37,
-      "current_price": 762.2,
-      "unrealized_pnl": 5.79,
-      "unrealized_pnl_pct": 0.067,
-      "value_base": 92.23,
+      "current_price": 791.51,
+      "unrealized_pnl": 9.33,
+      "unrealized_pnl_pct": 0.108,
+      "value_base": 95.77,
       "cost_base": 86.44,
       "stop": 654.03,
       "target": 835.04
@@ -59,13 +45,27 @@
       "is_tase": false,
       "quantity": 0.118,
       "avg_price": 660.95,
-      "current_price": 649.34,
-      "unrealized_pnl": -1.37,
-      "unrealized_pnl_pct": -0.0176,
-      "value_base": 76.62,
+      "current_price": 687.34,
+      "unrealized_pnl": 3.11,
+      "unrealized_pnl_pct": 0.0399,
+      "value_base": 81.11,
       "cost_base": 77.99,
       "stop": 599.45,
       "target": 783.96
+    },
+    {
+      "symbol": "AVGO",
+      "currency": "USD",
+      "is_tase": false,
+      "quantity": 0.2114,
+      "avg_price": 350.98,
+      "current_price": 350.8,
+      "unrealized_pnl": -0.04,
+      "unrealized_pnl_pct": -0.0005,
+      "value_base": 74.16,
+      "cost_base": 74.2,
+      "stop": 302.76,
+      "target": 447.4
     },
     {
       "symbol": "PLTR",
@@ -73,16 +73,32 @@
       "is_tase": false,
       "quantity": 0.3128,
       "avg_price": 182.89,
-      "current_price": 180.87,
-      "unrealized_pnl": -0.63,
-      "unrealized_pnl_pct": -0.0111,
-      "value_base": 56.58,
+      "current_price": 179.83,
+      "unrealized_pnl": -0.96,
+      "unrealized_pnl_pct": -0.0167,
+      "value_base": 56.25,
       "cost_base": 57.21,
       "stop": 159.54,
       "target": 229.6
     }
   ],
   "recent_trades": [
+    {
+      "timestamp": "2026-12-12T11:22:09.886944+00:00",
+      "symbol": "V",
+      "side": "SELL",
+      "quantity": 0.327,
+      "price": 429.19,
+      "currency": "USD"
+    },
+    {
+      "timestamp": "2026-12-12T11:22:09.882961+00:00",
+      "symbol": "AVGO",
+      "side": "BUY",
+      "quantity": 0.2114,
+      "price": 350.98,
+      "currency": "USD"
+    },
     {
       "timestamp": "2026-12-09T06:00:30.539283+00:00",
       "symbol": "AVGO",
@@ -161,22 +177,6 @@
       "side": "SELL",
       "quantity": 0.1332,
       "price": 1097.36,
-      "currency": "USD"
-    },
-    {
-      "timestamp": "2026-11-21T02:42:05.007188+00:00",
-      "symbol": "AVGO",
-      "side": "SELL",
-      "quantity": 0.1701,
-      "price": 310.15,
-      "currency": "USD"
-    },
-    {
-      "timestamp": "2026-11-21T02:42:05.000373+00:00",
-      "symbol": "AMZN",
-      "side": "SELL",
-      "quantity": 0.312,
-      "price": 246.7,
       "currency": "USD"
     }
   ],
@@ -444,18 +444,60 @@
       "value": 1023.6,
       "contributed": 1050.0,
       "bench": 980.65
+    },
+    {
+      "date": "2026-12-12",
+      "value": 1029.86,
+      "contributed": 1050.0,
+      "bench": 983.14
     }
   ],
   "starting_cash": 150.0,
   "deposited": 900.0,
   "contributed": 1050.0,
-  "profit": -26.4,
+  "profit": -20.14,
   "num_deposits": 3,
   "next_deposit": {
     "date": "2027-01-10",
     "amount": 300.0
   },
   "activity": [
+    {
+      "type": "SELL",
+      "timestamp": "2026-12-12T11:22:09.886944+00:00",
+      "symbol": "V",
+      "quantity": 0.327,
+      "price": 429.19,
+      "currency": "USD",
+      "total": 140.34,
+      "commission": 0.0,
+      "cash_before": 462.75,
+      "cash_after": 603.09,
+      "usd_ils": 3.3043,
+      "usd_ils_estimated": false,
+      "reason": "signal",
+      "reason_text": "איתות של האסטרטגיה",
+      "avg_cost": 422.37,
+      "realized_pnl": 2.23
+    },
+    {
+      "type": "BUY",
+      "timestamp": "2026-12-12T11:22:09.882961+00:00",
+      "symbol": "AVGO",
+      "quantity": 0.2114,
+      "price": 350.98,
+      "currency": "USD",
+      "total": 74.2,
+      "commission": 0.0,
+      "cash_before": 536.94,
+      "cash_after": 462.75,
+      "usd_ils": 3.3043,
+      "usd_ils_estimated": false,
+      "reason": "signal",
+      "reason_text": "איתות של האסטרטגיה",
+      "stop": 302.76,
+      "target": 447.4
+    },
     {
       "type": "DEPOSIT",
       "timestamp": "2026-12-10T09:53:37.868679+00:00",
@@ -1413,9 +1455,9 @@
   ],
   "benchmark": {
     "symbol": "SPY",
-    "value": 980.65,
+    "value": 983.14,
     "contributed": 1050.0,
-    "change_pct": -0.0661,
+    "change_pct": -0.0637,
     "start_date": "2026-10-09"
   }
 }

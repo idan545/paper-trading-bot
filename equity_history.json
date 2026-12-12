@@ -262,5 +262,11 @@
     "value": 1023.6,
     "contributed": 1050.0,
     "bench": 980.65
+  },
+  {
+    "date": "2026-12-12",
+    "value": 1029.86,
+    "contributed": 1050.0,
+    "bench": 983.14
   }
 ]

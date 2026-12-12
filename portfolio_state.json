@@ -1,17 +1,9 @@
 {
   "base_currency": "USD",
-  "cash": 536.9449091880185,
+  "cash": 603.0923033150236,
   "commission_rate": 0.0,
   "min_commission": 0.0,
   "positions": {
-    "V": {
-      "symbol": "V",
-      "quantity": 0.327,
-      "avg_price": 422.37108366394034,
-      "currency": "USD",
-      "stop": 399.28691413930136,
-      "target": 468.5394227132184
-    },
     "AAPL": {
       "symbol": "AAPL",
       "quantity": 0.3528,
@@ -43,6 +35,14 @@
       "currency": "USD",
       "stop": 599.4450155988418,
       "target": 783.9608841465545
+    },
+    "AVGO": {
+      "symbol": "AVGO",
+      "quantity": 0.2114,
+      "avg_price": 350.9753877868652,
+      "currency": "USD",
+      "stop": 302.7641145470466,
+      "target": 447.3979342665025
     }
   },
   "trades": [
@@ -963,6 +963,42 @@
       "target": 0.0,
       "avg_cost": 338.99662307739254,
       "realized_pnl": -4.248549831907642
+    },
+    {
+      "timestamp": "2026-12-12T11:22:09.882961+00:00",
+      "symbol": "AVGO",
+      "side": "BUY",
+      "quantity": 0.2114,
+      "price": 350.9753877868652,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 462.74871220987524,
+      "cash_before": 536.9449091880185,
+      "total": 74.1961969781433,
+      "usd_ils": 3.304349899291992,
+      "reason": "signal",
+      "stop": 302.7641145470466,
+      "target": 447.3979342665025,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-12T11:22:09.886944+00:00",
+      "symbol": "V",
+      "side": "SELL",
+      "quantity": 0.327,
+      "price": 429.18529389953613,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 603.0923033150236,
+      "cash_before": 462.74871220987524,
+      "total": 140.34359110514833,
+      "usd_ils": 3.304349899291992,
+      "reason": "signal",
+      "stop": 0.0,
+      "target": 0.0,
+      "avg_cost": 422.37108366394034,
+      "realized_pnl": 2.228246747039825
     }
   ],
   "meta": {
