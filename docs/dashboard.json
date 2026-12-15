@@ -1,40 +1,26 @@
 {
-  "as_of": "2026-12-12T11:22:10+00:00",
+  "as_of": "2026-12-15T15:35:21+00:00",
   "base_currency": "USD",
-  "usd_ils": 3.3043,
-  "total_value": 1029.86,
-  "cash": 603.09,
-  "invested": 426.76,
-  "day_change": 6.26,
-  "day_change_pct": 0.0061,
-  "total_change_pct": -0.0192,
-  "num_positions": 5,
-  "num_trades": 53,
+  "usd_ils": 3.3839,
+  "total_value": 1029.18,
+  "cash": 720.24,
+  "invested": 308.94,
+  "day_change": -0.68,
+  "day_change_pct": -0.0007,
+  "total_change_pct": -0.0198,
+  "num_positions": 4,
+  "num_trades": 54,
   "positions": [
-    {
-      "symbol": "AAPL",
-      "currency": "USD",
-      "is_tase": false,
-      "quantity": 0.3528,
-      "avg_price": 358.72,
-      "current_price": 338.65,
-      "unrealized_pnl": -7.08,
-      "unrealized_pnl_pct": -0.0559,
-      "value_base": 119.48,
-      "cost_base": 126.56,
-      "stop": 338.15,
-      "target": 399.86
-    },
     {
       "symbol": "ESLT",
       "currency": "USD",
       "is_tase": false,
       "quantity": 0.121,
       "avg_price": 714.37,
-      "current_price": 791.51,
-      "unrealized_pnl": 9.33,
-      "unrealized_pnl_pct": 0.108,
-      "value_base": 95.77,
+      "current_price": 819.74,
+      "unrealized_pnl": 12.75,
+      "unrealized_pnl_pct": 0.1475,
+      "value_base": 99.19,
       "cost_base": 86.44,
       "stop": 654.03,
       "target": 835.04
@@ -45,10 +31,10 @@
       "is_tase": false,
       "quantity": 0.118,
       "avg_price": 660.95,
-      "current_price": 687.34,
-      "unrealized_pnl": 3.11,
-      "unrealized_pnl_pct": 0.0399,
-      "value_base": 81.11,
+      "current_price": 670.08,
+      "unrealized_pnl": 1.08,
+      "unrealized_pnl_pct": 0.0138,
+      "value_base": 79.07,
       "cost_base": 77.99,
       "stop": 599.45,
       "target": 783.96
@@ -59,10 +45,10 @@
       "is_tase": false,
       "quantity": 0.2114,
       "avg_price": 350.98,
-      "current_price": 350.8,
-      "unrealized_pnl": -0.04,
-      "unrealized_pnl_pct": -0.0005,
-      "value_base": 74.16,
+      "current_price": 353.09,
+      "unrealized_pnl": 0.45,
+      "unrealized_pnl_pct": 0.006,
+      "value_base": 74.64,
       "cost_base": 74.2,
       "stop": 302.76,
       "target": 447.4
@@ -73,16 +59,24 @@
       "is_tase": false,
       "quantity": 0.3128,
       "avg_price": 182.89,
-      "current_price": 179.83,
-      "unrealized_pnl": -0.96,
-      "unrealized_pnl_pct": -0.0167,
-      "value_base": 56.25,
+      "current_price": 179.14,
+      "unrealized_pnl": -1.17,
+      "unrealized_pnl_pct": -0.0205,
+      "value_base": 56.04,
       "cost_base": 57.21,
       "stop": 159.54,
       "target": 229.6
     }
   ],
   "recent_trades": [
+    {
+      "timestamp": "2026-12-15T15:35:21.342382+00:00",
+      "symbol": "AAPL",
+      "side": "SELL",
+      "quantity": 0.3528,
+      "price": 332.04,
+      "currency": "USD"
+    },
     {
       "timestamp": "2026-12-12T11:22:09.886944+00:00",
       "symbol": "V",
@@ -169,14 +163,6 @@
       "side": "BUY",
       "quantity": 0.3528,
       "price": 358.72,
-      "currency": "USD"
-    },
-    {
-      "timestamp": "2026-11-24T05:27:01.625685+00:00",
-      "symbol": "COST",
-      "side": "SELL",
-      "quantity": 0.1332,
-      "price": 1097.36,
       "currency": "USD"
     }
   ],
@@ -450,18 +436,42 @@
       "value": 1029.86,
       "contributed": 1050.0,
       "bench": 983.14
+    },
+    {
+      "date": "2026-12-15",
+      "value": 1029.18,
+      "contributed": 1050.0,
+      "bench": 969.15
     }
   ],
   "starting_cash": 150.0,
   "deposited": 900.0,
   "contributed": 1050.0,
-  "profit": -20.14,
+  "profit": -20.82,
   "num_deposits": 3,
   "next_deposit": {
     "date": "2027-01-10",
     "amount": 300.0
   },
   "activity": [
+    {
+      "type": "SELL",
+      "timestamp": "2026-12-15T15:35:21.342382+00:00",
+      "symbol": "AAPL",
+      "quantity": 0.3528,
+      "price": 332.04,
+      "currency": "USD",
+      "total": 117.15,
+      "commission": 0.0,
+      "cash_before": 603.09,
+      "cash_after": 720.24,
+      "usd_ils": 3.3839,
+      "usd_ils_estimated": false,
+      "reason": "stop",
+      "reason_text": "stop-loss: המחיר ירד לרמת ההגנה",
+      "avg_cost": 358.72,
+      "realized_pnl": -9.41
+    },
     {
       "type": "SELL",
       "timestamp": "2026-12-12T11:22:09.886944+00:00",
@@ -1455,9 +1465,9 @@
   ],
   "benchmark": {
     "symbol": "SPY",
-    "value": 983.14,
+    "value": 969.15,
     "contributed": 1050.0,
-    "change_pct": -0.0637,
+    "change_pct": -0.077,
     "start_date": "2026-10-09"
   }
 }

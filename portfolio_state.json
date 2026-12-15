@@ -1,17 +1,9 @@
 {
   "base_currency": "USD",
-  "cash": 603.0923033150236,
+  "cash": 720.2373864578825,
   "commission_rate": 0.0,
   "min_commission": 0.0,
   "positions": {
-    "AAPL": {
-      "symbol": "AAPL",
-      "quantity": 0.3528,
-      "avg_price": 358.7192785491943,
-      "currency": "USD",
-      "stop": 338.1469635962018,
-      "target": 399.86390845517934
-    },
     "ESLT": {
       "symbol": "ESLT",
       "quantity": 0.121,
@@ -999,6 +991,24 @@
       "target": 0.0,
       "avg_cost": 422.37108366394034,
       "realized_pnl": 2.228246747039825
+    },
+    {
+      "timestamp": "2026-12-15T15:35:21.342382+00:00",
+      "symbol": "AAPL",
+      "side": "SELL",
+      "quantity": 0.3528,
+      "price": 332.04388645935063,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 720.2373864578825,
+      "cash_before": 603.0923033150236,
+      "total": 117.14508314285891,
+      "usd_ils": 3.3838999271392822,
+      "reason": "stop",
+      "stop": 0.0,
+      "target": 0.0,
+      "avg_cost": 358.7192785491943,
+      "realized_pnl": -9.411078329296851
     }
   ],
   "meta": {
