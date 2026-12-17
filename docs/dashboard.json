@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-16T09:34:37+00:00",
+  "as_of": "2026-12-17T01:52:43+00:00",
   "base_currency": "USD",
-  "usd_ils": 3.3869,
-  "total_value": 1023.47,
+  "usd_ils": 3.3832,
+  "total_value": 1026.48,
   "cash": 720.24,
-  "invested": 303.24,
-  "day_change": -5.71,
-  "day_change_pct": -0.0055,
-  "total_change_pct": -0.0253,
+  "invested": 306.24,
+  "day_change": 3.01,
+  "day_change_pct": 0.0029,
+  "total_change_pct": -0.0224,
   "num_positions": 4,
   "num_trades": 54,
   "positions": [
@@ -17,10 +17,10 @@
       "is_tase": false,
       "quantity": 0.121,
       "avg_price": 714.37,
-      "current_price": 800.39,
-      "unrealized_pnl": 10.41,
-      "unrealized_pnl_pct": 0.1204,
-      "value_base": 96.85,
+      "current_price": 818.07,
+      "unrealized_pnl": 12.55,
+      "unrealized_pnl_pct": 0.1452,
+      "value_base": 98.99,
       "cost_base": 86.44,
       "stop": 654.03,
       "target": 835.04
@@ -31,10 +31,10 @@
       "is_tase": false,
       "quantity": 0.118,
       "avg_price": 660.95,
-      "current_price": 659.14,
-      "unrealized_pnl": -0.21,
-      "unrealized_pnl_pct": -0.0027,
-      "value_base": 77.78,
+      "current_price": 657.72,
+      "unrealized_pnl": -0.38,
+      "unrealized_pnl_pct": -0.0049,
+      "value_base": 77.61,
       "cost_base": 77.99,
       "stop": 599.45,
       "target": 783.96
@@ -45,10 +45,10 @@
       "is_tase": false,
       "quantity": 0.2114,
       "avg_price": 350.98,
-      "current_price": 348.12,
-      "unrealized_pnl": -0.6,
-      "unrealized_pnl_pct": -0.0081,
-      "value_base": 73.59,
+      "current_price": 349.95,
+      "unrealized_pnl": -0.22,
+      "unrealized_pnl_pct": -0.0029,
+      "value_base": 73.98,
       "cost_base": 74.2,
       "stop": 302.76,
       "target": 447.4
@@ -59,10 +59,10 @@
       "is_tase": false,
       "quantity": 0.3128,
       "avg_price": 182.89,
-      "current_price": 175.89,
-      "unrealized_pnl": -2.19,
-      "unrealized_pnl_pct": -0.0383,
-      "value_base": 55.02,
+      "current_price": 177.96,
+      "unrealized_pnl": -1.54,
+      "unrealized_pnl_pct": -0.027,
+      "value_base": 55.67,
       "cost_base": 57.21,
       "stop": 159.54,
       "target": 229.6
@@ -448,12 +448,18 @@
       "value": 1023.47,
       "contributed": 1050.0,
       "bench": 972.19
+    },
+    {
+      "date": "2026-12-17",
+      "value": 1026.48,
+      "contributed": 1050.0,
+      "bench": 959.84
     }
   ],
   "starting_cash": 150.0,
   "deposited": 900.0,
   "contributed": 1050.0,
-  "profit": -26.53,
+  "profit": -23.52,
   "num_deposits": 3,
   "next_deposit": {
     "date": "2027-01-10",
@@ -1471,9 +1477,9 @@
   ],
   "benchmark": {
     "symbol": "SPY",
-    "value": 972.19,
+    "value": 959.84,
     "contributed": 1050.0,
-    "change_pct": -0.0741,
+    "change_pct": -0.0859,
     "start_date": "2026-10-09"
   }
 }
