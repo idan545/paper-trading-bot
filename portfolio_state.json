@@ -1,17 +1,9 @@
 {
   "base_currency": "USD",
-  "cash": 720.2373864578825,
+  "cash": 766.1196287528691,
   "commission_rate": 0.0,
   "min_commission": 0.0,
   "positions": {
-    "ESLT": {
-      "symbol": "ESLT",
-      "quantity": 0.121,
-      "avg_price": 714.3670147705078,
-      "currency": "USD",
-      "stop": 654.0296568752757,
-      "target": 835.041730560972
-    },
     "PLTR": {
       "symbol": "PLTR",
       "quantity": 0.3128,
@@ -35,6 +27,14 @@
       "currency": "USD",
       "stop": 302.7641145470466,
       "target": 447.3979342665025
+    },
+    "AMD": {
+      "symbol": "AMD",
+      "quantity": 0.1086,
+      "avg_price": 507.4335826721191,
+      "currency": "USD",
+      "stop": 413.4505379084944,
+      "target": 695.3996721993685
     }
   },
   "trades": [
@@ -1009,6 +1009,42 @@
       "target": 0.0,
       "avg_cost": 358.7192785491943,
       "realized_pnl": -9.411078329296851
+    },
+    {
+      "timestamp": "2026-12-18T00:54:44.317128+00:00",
+      "symbol": "AMD",
+      "side": "BUY",
+      "quantity": 0.1086,
+      "price": 507.4335826721191,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 665.1300993796904,
+      "cash_before": 720.2373864578825,
+      "total": 55.10728707819214,
+      "usd_ils": 3.3192999362945557,
+      "reason": "signal",
+      "stop": 413.4505379084944,
+      "target": 695.3996721993685,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-18T00:54:44.342417+00:00",
+      "symbol": "ESLT",
+      "side": "SELL",
+      "quantity": 0.121,
+      "price": 834.6242096956915,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 766.1196287528691,
+      "cash_before": 665.1300993796904,
+      "total": 100.98952937317867,
+      "usd_ils": 3.3192999362945557,
+      "reason": "target",
+      "stop": 0.0,
+      "target": 0.0,
+      "avg_cost": 714.3670147705078,
+      "realized_pnl": 14.551120585947231
     }
   ],
   "meta": {
