@@ -1,6 +1,6 @@
 {
   "base_currency": "USD",
-  "cash": 766.1196287528691,
+  "cash": 497.59445167027627,
   "commission_rate": 0.0,
   "min_commission": 0.0,
   "positions": {
@@ -35,6 +35,22 @@
       "currency": "USD",
       "stop": 413.4505379084944,
       "target": 695.3996721993685
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "quantity": 0.4904,
+      "avg_price": 264.5121948852539,
+      "currency": "USD",
+      "stop": 243.49789766377498,
+      "target": 306.54078932821176
+    },
+    "ESLT": {
+      "symbol": "ESLT",
+      "quantity": 0.1637,
+      "avg_price": 847.9437795410156,
+      "currency": "USD",
+      "stop": 784.0850834118376,
+      "target": 975.6611717993717
     }
   },
   "trades": [
@@ -1045,6 +1061,42 @@
       "target": 0.0,
       "avg_cost": 714.3670147705078,
       "realized_pnl": 14.551120585947231
+    },
+    {
+      "timestamp": "2026-12-19T00:49:31.172808+00:00",
+      "symbol": "AMZN",
+      "side": "BUY",
+      "quantity": 0.4904,
+      "price": 264.5121948852539,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 636.4028483811405,
+      "cash_before": 766.1196287528691,
+      "total": 129.7167803717285,
+      "usd_ils": 3.3176000118255615,
+      "reason": "signal",
+      "stop": 243.49789766377498,
+      "target": 306.54078932821176,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-19T00:49:31.189027+00:00",
+      "symbol": "ESLT",
+      "side": "BUY",
+      "quantity": 0.1637,
+      "price": 847.9437795410156,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 497.59445167027627,
+      "cash_before": 636.4028483811405,
+      "total": 138.80839671086426,
+      "usd_ils": 3.3176000118255615,
+      "reason": "signal",
+      "stop": 784.0850834118376,
+      "target": 975.6611717993717,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
     }
   ],
   "meta": {
