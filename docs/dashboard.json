@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-19T00:49:31+00:00",
+  "as_of": "2026-12-22T02:49:09+00:00",
   "base_currency": "USD",
-  "usd_ils": 3.3176,
-  "total_value": 1052.31,
-  "cash": 497.59,
-  "invested": 554.72,
-  "day_change": 4.88,
-  "day_change_pct": 0.0047,
-  "total_change_pct": 0.0022,
-  "num_positions": 6,
-  "num_trades": 58,
+  "usd_ils": 3.3188,
+  "total_value": 1059.36,
+  "cash": 364.34,
+  "invested": 695.02,
+  "day_change": 7.05,
+  "day_change_pct": 0.0067,
+  "total_change_pct": 0.0089,
+  "num_positions": 7,
+  "num_trades": 59,
   "positions": [
     {
       "symbol": "ESLT",
@@ -17,13 +17,27 @@
       "is_tase": false,
       "quantity": 0.1637,
       "avg_price": 847.94,
-      "current_price": 847.52,
-      "unrealized_pnl": -0.07,
-      "unrealized_pnl_pct": -0.0005,
-      "value_base": 138.74,
+      "current_price": 856.68,
+      "unrealized_pnl": 1.43,
+      "unrealized_pnl_pct": 0.0103,
+      "value_base": 140.24,
       "cost_base": 138.81,
       "stop": 784.09,
       "target": 975.66
+    },
+    {
+      "symbol": "NFLX",
+      "currency": "USD",
+      "is_tase": false,
+      "quantity": 2.1118,
+      "avg_price": 63.1,
+      "current_price": 63.07,
+      "unrealized_pnl": -0.07,
+      "unrealized_pnl_pct": -0.0005,
+      "value_base": 133.19,
+      "cost_base": 133.26,
+      "stop": 58.13,
+      "target": 73.05
     },
     {
       "symbol": "AMZN",
@@ -31,10 +45,10 @@
       "is_tase": false,
       "quantity": 0.4904,
       "avg_price": 264.51,
-      "current_price": 264.38,
-      "unrealized_pnl": -0.06,
-      "unrealized_pnl_pct": -0.0005,
-      "value_base": 129.65,
+      "current_price": 269.62,
+      "unrealized_pnl": 2.5,
+      "unrealized_pnl_pct": 0.0193,
+      "value_base": 132.22,
       "cost_base": 129.72,
       "stop": 243.5,
       "target": 306.54
@@ -45,10 +59,10 @@
       "is_tase": false,
       "quantity": 0.118,
       "avg_price": 660.95,
-      "current_price": 712.46,
-      "unrealized_pnl": 6.08,
-      "unrealized_pnl_pct": 0.0779,
-      "value_base": 84.07,
+      "current_price": 722.49,
+      "unrealized_pnl": 7.26,
+      "unrealized_pnl_pct": 0.0931,
+      "value_base": 85.25,
       "cost_base": 77.99,
       "stop": 599.45,
       "target": 783.96
@@ -59,10 +73,10 @@
       "is_tase": false,
       "quantity": 0.2114,
       "avg_price": 350.98,
-      "current_price": 391.05,
-      "unrealized_pnl": 8.47,
-      "unrealized_pnl_pct": 0.1142,
-      "value_base": 82.67,
+      "current_price": 399.79,
+      "unrealized_pnl": 10.32,
+      "unrealized_pnl_pct": 0.1391,
+      "value_base": 84.52,
       "cost_base": 74.2,
       "stop": 302.76,
       "target": 447.4
@@ -73,10 +87,10 @@
       "is_tase": false,
       "quantity": 0.3128,
       "avg_price": 182.89,
-      "current_price": 204.26,
-      "unrealized_pnl": 6.68,
-      "unrealized_pnl_pct": 0.1168,
-      "value_base": 63.89,
+      "current_price": 207.04,
+      "unrealized_pnl": 7.55,
+      "unrealized_pnl_pct": 0.132,
+      "value_base": 64.76,
       "cost_base": 57.21,
       "stop": 159.54,
       "target": 229.6
@@ -87,16 +101,24 @@
       "is_tase": false,
       "quantity": 0.1086,
       "avg_price": 507.43,
-      "current_price": 512.84,
-      "unrealized_pnl": 0.59,
-      "unrealized_pnl_pct": 0.0107,
-      "value_base": 55.69,
+      "current_price": 504.94,
+      "unrealized_pnl": -0.27,
+      "unrealized_pnl_pct": -0.0049,
+      "value_base": 54.84,
       "cost_base": 55.11,
       "stop": 413.45,
       "target": 695.4
     }
   ],
   "recent_trades": [
+    {
+      "timestamp": "2026-12-22T02:49:09.736993+00:00",
+      "symbol": "NFLX",
+      "side": "BUY",
+      "quantity": 2.1118,
+      "price": 63.1,
+      "currency": "USD"
+    },
     {
       "timestamp": "2026-12-19T00:49:31.189027+00:00",
       "symbol": "ESLT",
@@ -183,14 +205,6 @@
       "side": "BUY",
       "quantity": 0.3128,
       "price": 182.89,
-      "currency": "USD"
-    },
-    {
-      "timestamp": "2026-12-02T16:57:46.317590+00:00",
-      "symbol": "ESLT",
-      "side": "BUY",
-      "quantity": 0.121,
-      "price": 714.37,
       "currency": "USD"
     }
   ],
@@ -494,18 +508,42 @@
       "value": 1052.31,
       "contributed": 1050.0,
       "bench": 1013.95
+    },
+    {
+      "date": "2026-12-22",
+      "value": 1059.36,
+      "contributed": 1050.0,
+      "bench": 1019.65
     }
   ],
   "starting_cash": 150.0,
   "deposited": 900.0,
   "contributed": 1050.0,
-  "profit": 2.31,
+  "profit": 9.36,
   "num_deposits": 3,
   "next_deposit": {
     "date": "2027-01-10",
     "amount": 300.0
   },
   "activity": [
+    {
+      "type": "BUY",
+      "timestamp": "2026-12-22T02:49:09.736993+00:00",
+      "symbol": "NFLX",
+      "quantity": 2.1118,
+      "price": 63.1,
+      "currency": "USD",
+      "total": 133.26,
+      "commission": 0.0,
+      "cash_before": 497.59,
+      "cash_after": 364.34,
+      "usd_ils": 3.3188,
+      "usd_ils_estimated": false,
+      "reason": "signal",
+      "reason_text": "איתות של האסטרטגיה",
+      "stop": 58.13,
+      "target": 73.05
+    },
     {
       "type": "BUY",
       "timestamp": "2026-12-19T00:49:31.189027+00:00",
@@ -1589,9 +1627,9 @@
   ],
   "benchmark": {
     "symbol": "SPY",
-    "value": 1013.95,
+    "value": 1019.65,
     "contributed": 1050.0,
-    "change_pct": -0.0343,
+    "change_pct": -0.0289,
     "start_date": "2026-10-09"
   }
 }

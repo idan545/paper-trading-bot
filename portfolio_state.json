@@ -1,6 +1,6 @@
 {
   "base_currency": "USD",
-  "cash": 497.59445167027627,
+  "cash": 364.33663070206876,
   "commission_rate": 0.0,
   "min_commission": 0.0,
   "positions": {
@@ -51,6 +51,14 @@
       "currency": "USD",
       "stop": 784.0850834118376,
       "target": 975.6611717993717
+    },
+    "NFLX": {
+      "symbol": "NFLX",
+      "quantity": 2.1118,
+      "avg_price": 63.10153469467162,
+      "currency": "USD",
+      "stop": 58.127552652683526,
+      "target": 73.04949877864783
     }
   },
   "trades": [
@@ -1095,6 +1103,24 @@
       "reason": "signal",
       "stop": 784.0850834118376,
       "target": 975.6611717993717,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-22T02:49:09.736993+00:00",
+      "symbol": "NFLX",
+      "side": "BUY",
+      "quantity": 2.1118,
+      "price": 63.10153469467163,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 364.33663070206876,
+      "cash_before": 497.59445167027627,
+      "total": 133.25782096820754,
+      "usd_ils": 3.3187999725341797,
+      "reason": "signal",
+      "stop": 58.127552652683526,
+      "target": 73.04949877864783,
       "avg_cost": 0.0,
       "realized_pnl": 0.0
     }
