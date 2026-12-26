@@ -1,6 +1,6 @@
 {
   "base_currency": "USD",
-  "cash": 364.33663070206876,
+  "cash": 24.199574488117662,
   "commission_rate": 0.0,
   "min_commission": 0.0,
   "positions": {
@@ -59,6 +59,22 @@
       "currency": "USD",
       "stop": 58.127552652683526,
       "target": 73.04949877864783
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "quantity": 0.596,
+      "avg_price": 345.84284843444823,
+      "currency": "USD",
+      "stop": 329.2708286529024,
+      "target": 378.9868879975398
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "quantity": 0.4573,
+      "avg_price": 293.0564586639404,
+      "currency": "USD",
+      "stop": 270.5259859539904,
+      "target": 338.1174040838404
     }
   },
   "trades": [
@@ -1121,6 +1137,42 @@
       "reason": "signal",
       "stop": 58.127552652683526,
       "target": 73.04949877864783,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T01:30:05.738959+00:00",
+      "symbol": "AAPL",
+      "side": "BUY",
+      "quantity": 0.596,
+      "price": 345.84284843444823,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 158.21429303513762,
+      "cash_before": 364.33663070206876,
+      "total": 206.12233766693114,
+      "usd_ils": 3.307499885559082,
+      "reason": "signal",
+      "stop": 329.2708286529024,
+      "target": 378.9868879975398,
+      "avg_cost": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
+      "timestamp": "2026-12-26T01:30:05.745506+00:00",
+      "symbol": "GOOGL",
+      "side": "BUY",
+      "quantity": 0.4573,
+      "price": 293.0564586639404,
+      "currency": "USD",
+      "commission": 0.0,
+      "cash_after": 24.199574488117662,
+      "cash_before": 158.21429303513762,
+      "total": 134.01471854701995,
+      "usd_ils": 3.307499885559082,
+      "reason": "signal",
+      "stop": 270.5259859539904,
+      "target": 338.1174040838404,
       "avg_cost": 0.0,
       "realized_pnl": 0.0
     }
