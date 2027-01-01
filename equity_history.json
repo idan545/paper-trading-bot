@@ -346,5 +346,11 @@
     "value": 1050.93,
     "contributed": 1050.0,
     "bench": 1026.33
+  },
+  {
+    "date": "2027-01-01",
+    "value": 1044.55,
+    "contributed": 1050.0,
+    "bench": 1017.04
   }
 ]
